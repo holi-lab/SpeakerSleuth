@@ -1,0 +1,15 @@
+# Benchmark audio (distributed separately)
+/benchmark/*
+!/benchmark/benchmark_summary.json
+!/benchmark/extended_vc_assignment.json
+/vc_ranking/artifacts/
+*.tar
+/.cache/
+
+# Outputs
+/results/
+/pretrained_models/
+
+__pycache__/
+*.pyc
+*.wav

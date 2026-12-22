@@ -1,0 +1,69 @@
+{
+  "layout": "<dataset>/<scenario>/<turn_config>/<sample_id>/{metadata.json, audio/}",
+  "scenarios": {
+    "s1": "S1: fully consistent",
+    "s2": "S2: gender switch",
+    "s3": "S3: similar speaker"
+  },
+  "5turn": {
+    "total_samples": 1818,
+    "unique_samples": 606,
+    "by_dataset": {
+      "behavior-sd": 477,
+      "dailytalk": 567,
+      "bazinga": 636,
+      "ami": 138
+    },
+    "by_scenario": {
+      "behavior-sd/s3": 159,
+      "behavior-sd/s1": 159,
+      "dailytalk/s2": 189,
+      "bazinga/s2": 212,
+      "dailytalk/s1": 189,
+      "bazinga/s1": 212,
+      "dailytalk/s3": 189,
+      "ami/s2": 46,
+      "ami/s3": 46,
+      "bazinga/s3": 212,
+      "behavior-sd/s2": 159,
+      "ami/s1": 46
+    }
+  },
+  "10turn": {
+    "total_samples": 759,
+    "unique_samples": 253,
+    "by_dataset": {
+      "behavior-sd": 483,
+      "ami": 180,
+      "bazinga": 33,
+      "dailytalk": 63
+    },
+    "by_scenario": {
+      "behavior-sd/s3": 161,
+      "behavior-sd/s1": 161,
+      "ami/s2": 60,
+      "ami/s3": 60,
+      "behavior-sd/s2": 161,
+      "ami/s1": 60,
+      "bazinga/s3": 11,
+      "dailytalk/s1": 21,
+      "dailytalk/s3": 21,
+      "dailytalk/s2": 21,
+      "bazinga/s1": 11,
+      "bazinga/s2": 11
+    }
+  },
+  "extended_vc": {
+    "description": "5-turn benchmark with the inconsistent turn taken from one of four VC models per sample",
+    "assignment_file": "extended_vc_assignment.json",
+    "total_samples": 1815,
+    "pos_samples": 606,
+    "scenario_samples": 1209,
+    "model_distribution": {
+      "yourtts": 132,
+      "freevc": 277,
+      "cosyvoice3": 485,
+      "openvoice": 315
+    }
+  }
+}

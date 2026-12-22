@@ -1,0 +1,4682 @@
+{
+  "sample_0007": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "openvoice": 3,
+      "original": 1
+    },
+    "discard": {
+      "yourtts": false,
+      "cosyvoice3": false,
+      "openvoice": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:36:54.653681+00:00"
+  },
+  "sample_0361": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "original": 1,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:37:49.409783+00:00"
+  },
+  "sample_0297": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "openvoice": 3,
+      "original": 1
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:38:39.592791+00:00"
+  },
+  "sample_0118": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "yourtts": 4,
+      "cosyvoice3": 1,
+      "original": 3
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:39:22.736172+00:00"
+  },
+  "sample_0317": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 3,
+      "openvoice": 4,
+      "cosyvoice3": 2,
+      "original": 1
+    },
+    "discard": {
+      "yourtts": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:40:52.961443+00:00"
+  },
+  "sample_0417": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "openvoice",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "cosyvoice3": 2,
+      "openvoice": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:43:57.620624+00:00"
+  },
+  "sample_0341": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "original",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "original": 2,
+      "yourtts": 4,
+      "cosyvoice3": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "yourtts": true,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:44:37.489739+00:00"
+  },
+  "sample_0465": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "original": 2,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:45:19.996699+00:00"
+  },
+  "sample_0285": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "openvoice": 3,
+      "yourtts": 4,
+      "original": 1
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:46:23.476728+00:00"
+  },
+  "sample_0152": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "openvoice": 4,
+      "original": 1,
+      "yourtts": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": true,
+      "original": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:46:59.776240+00:00"
+  },
+  "sample_0072": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "yourtts": 4,
+      "original": 2,
+      "cosyvoice3": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:47:25.588263+00:00"
+  },
+  "sample_0115": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "original": 1,
+      "cosyvoice3": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:48:05.554927+00:00"
+  },
+  "sample_0169": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "yourtts",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "openvoice": 2,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "original": false,
+      "yourtts": true,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:48:35.129401+00:00"
+  },
+  "sample_0305": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:49:03.980393+00:00"
+  },
+  "sample_0180": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "openvoice": 3,
+      "original": 1
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": false,
+      "openvoice": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:49:29.545535+00:00"
+  },
+  "sample_0373": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:49:53.692999+00:00"
+  },
+  "sample_0001": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "yourtts": 3,
+      "original": 2,
+      "openvoice": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:50:34.570393+00:00"
+  },
+  "sample_0006": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 4,
+      "cosyvoice3": 2,
+      "original": 1,
+      "yourtts": 3
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:51:07.283513+00:00"
+  },
+  "sample_0067": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 3,
+      "original": 1,
+      "openvoice": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:52:09.310500+00:00"
+  },
+  "sample_0347": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "original": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:52:49.267330+00:00"
+  },
+  "sample_0287": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 4,
+      "yourtts": 3,
+      "original": 2,
+      "cosyvoice3": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:53:35.166417+00:00"
+  },
+  "sample_0194": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 1,
+      "openvoice": 3,
+      "original": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:54:03.939137+00:00"
+  },
+  "sample_0091": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 3,
+      "cosyvoice3": 2,
+      "openvoice": 4,
+      "original": 1
+    },
+    "discard": {
+      "yourtts": false,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:54:33.049701+00:00"
+  },
+  "sample_0189": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "original": 1,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:54:58.310339+00:00"
+  },
+  "sample_0388": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "openvoice": 2,
+      "original": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:55:34.334686+00:00"
+  },
+  "sample_0044": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 4,
+      "cosyvoice3": 2,
+      "yourtts": 3
+    },
+    "discard": {
+      "original": false,
+      "openvoice": true,
+      "cosyvoice3": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:56:00.217229+00:00"
+  },
+  "sample_0304": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "openvoice": 2,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:56:29.148354+00:00"
+  },
+  "sample_0004": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "original": 1,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "yourtts": false,
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:56:59.279985+00:00"
+  },
+  "sample_0458": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "original": 1
+    },
+    "discard": {
+      "yourtts": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:57:22.186825+00:00"
+  },
+  "sample_0370": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "cosyvoice3": 1,
+      "original": 2
+    },
+    "discard": {
+      "yourtts": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:57:53.215528+00:00"
+  },
+  "sample_0214": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "yourtts": 3,
+      "original": 2,
+      "openvoice": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:58:24.621111+00:00"
+  },
+  "sample_0470": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 3,
+      "cosyvoice3": 2,
+      "openvoice": 4
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:58:46.769344+00:00"
+  },
+  "sample_0143": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 4,
+      "openvoice": 3,
+      "original": 1,
+      "yourtts": 2
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T12:59:33.473821+00:00"
+  },
+  "sample_0043": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "original": 1
+    },
+    "discard": {
+      "yourtts": true,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:00:05.760623+00:00"
+  },
+  "sample_0449": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 1,
+      "yourtts": 4,
+      "cosyvoice3": 3,
+      "original": 2
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:00:29.832386+00:00"
+  },
+  "sample_0060": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:00:59.254432+00:00"
+  },
+  "sample_0274": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "openvoice": 3,
+      "original": 1,
+      "yourtts": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:01:35.108163+00:00"
+  },
+  "sample_0337": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "original": 2,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:02:25.083678+00:00"
+  },
+  "sample_0249": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "cosyvoice3": 3,
+      "openvoice": 2
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:03:13.768362+00:00"
+  },
+  "sample_0162": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "original": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:03:35.909592+00:00"
+  },
+  "sample_0066": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 2,
+      "openvoice": 3,
+      "cosyvoice3": 1
+    },
+    "discard": {
+      "yourtts": false,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:04:05.249636+00:00"
+  },
+  "sample_0364": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "openvoice": 3,
+      "yourtts": 4,
+      "original": 2
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:04:35.211589+00:00"
+  },
+  "sample_0442": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "openvoice": 3,
+      "yourtts": 4,
+      "original": 1
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:05:02.916423+00:00"
+  },
+  "sample_0132": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 3,
+      "openvoice": 2,
+      "yourtts": 4,
+      "original": 1
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:05:23.229266+00:00"
+  },
+  "sample_0431": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 1,
+      "original": 3,
+      "cosyvoice3": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:05:46.153070+00:00"
+  },
+  "sample_0389": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "openvoice": 3,
+      "yourtts": 4,
+      "original": 1
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:06:19.436300+00:00"
+  },
+  "sample_0109": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "original": 1,
+      "cosyvoice3": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:06:40.368891+00:00"
+  },
+  "sample_0080": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 3,
+      "original": 1,
+      "openvoice": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:07:12.649485+00:00"
+  },
+  "sample_0136": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 2,
+      "openvoice": 1,
+      "cosyvoice3": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:07:51.858854+00:00"
+  },
+  "sample_0009": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "original": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:08:29.554691+00:00"
+  },
+  "sample_0310": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 3,
+      "yourtts": 4,
+      "original": 1,
+      "openvoice": 2
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": true,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T13:09:04.127114+00:00"
+  },
+  "sample_0056": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "yourtts": 4,
+      "original": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:05:26.489743+00:00"
+  },
+  "sample_0191": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 4,
+      "yourtts": 3,
+      "original": 1,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "openvoice": true,
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:05:51.760836+00:00"
+  },
+  "sample_0286": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "cosyvoice3": 1,
+      "yourtts": 4,
+      "original": 2
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:06:26.084465+00:00"
+  },
+  "sample_0329": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:06:48.539746+00:00"
+  },
+  "sample_0111": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "openvoice": 3,
+      "original": 1,
+      "yourtts": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:07:26.462952+00:00"
+  },
+  "sample_0262": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "cosyvoice3": 1,
+      "original": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:07:56.583921+00:00"
+  },
+  "sample_0489": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "openvoice",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "original": 2,
+      "openvoice": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:08:27.029072+00:00"
+  },
+  "sample_0184": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 2,
+      "cosyvoice3": 1,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:09:00.166793+00:00"
+  },
+  "sample_0063": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 4,
+      "yourtts": 3,
+      "openvoice": 2,
+      "original": 1
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": false,
+      "openvoice": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:09:35.582826+00:00"
+  },
+  "sample_0473": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "openvoice": 2,
+      "yourtts": 4,
+      "original": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:10:06.152505+00:00"
+  },
+  "sample_0203": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "cosyvoice3": 3,
+      "original": 1,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:10:29.004839+00:00"
+  },
+  "sample_0155": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "openvoice": 3,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:10:58.249409+00:00"
+  },
+  "sample_0236": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:11:24.004534+00:00"
+  },
+  "sample_0201": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "original": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:11:52.149919+00:00"
+  },
+  "sample_0374": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "original": 2,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:12:16.909926+00:00"
+  },
+  "sample_0017": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "cosyvoice3": 4,
+      "yourtts": 3,
+      "openvoice": 2
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:12:49.547078+00:00"
+  },
+  "sample_0469": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 2,
+      "openvoice": 3,
+      "yourtts": 4,
+      "cosyvoice3": 1
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "yourtts": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:13:15.731172+00:00"
+  },
+  "sample_0110": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 2,
+      "openvoice": 3,
+      "cosyvoice3": 1,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:13:48.794947+00:00"
+  },
+  "sample_0170": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "cosyvoice3": 2,
+      "yourtts": 3,
+      "openvoice": 4
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": false,
+      "openvoice": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:14:12.113184+00:00"
+  },
+  "sample_0010": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "original": 1,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:14:51.744509+00:00"
+  },
+  "sample_0367": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 2,
+      "cosyvoice3": 3,
+      "openvoice": 1
+    },
+    "discard": {
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:15:17.965712+00:00"
+  },
+  "sample_0345": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "yourtts": 4,
+      "original": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": true,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:15:43.897493+00:00"
+  },
+  "sample_0242": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "openvoice",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "cosyvoice3": 3,
+      "openvoice": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:16:05.163437+00:00"
+  },
+  "sample_0454": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 3,
+      "openvoice": 2,
+      "yourtts": 4,
+      "original": 1
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:16:25.728674+00:00"
+  },
+  "sample_0263": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "original": 1,
+      "yourtts": 4,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "yourtts": true,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:16:48.180195+00:00"
+  },
+  "sample_0316": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "openvoice": 3,
+      "yourtts": 4,
+      "original": 2
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:17:18.245629+00:00"
+  },
+  "sample_0444": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "original": 2,
+      "cosyvoice3": 1,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:17:42.878989+00:00"
+  },
+  "sample_0207": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "original": 1,
+      "yourtts": 4,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "yourtts": true,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:18:17.211721+00:00"
+  },
+  "sample_0077": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:18:47.376666+00:00"
+  },
+  "sample_0141": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "openvoice": 2,
+      "original": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:19:18.526251+00:00"
+  },
+  "sample_0020": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 2,
+      "cosyvoice3": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:19:52.307768+00:00"
+  },
+  "sample_0399": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "yourtts",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "original": false,
+      "yourtts": true,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:20:20.377792+00:00"
+  },
+  "sample_0450": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 2,
+      "cosyvoice3": 1,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:20:51.878587+00:00"
+  },
+  "sample_0175": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:21:08.891043+00:00"
+  },
+  "sample_0256": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 2,
+      "openvoice": 1,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "yourtts": false,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:21:36.940699+00:00"
+  },
+  "sample_0182": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "original": false,
+      "yourtts": true,
+      "cosyvoice3": false,
+      "openvoice": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:22:09.914508+00:00"
+  },
+  "sample_0177": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": true,
+      "openvoice": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:22:35.225112+00:00"
+  },
+  "sample_0332": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:23:09.121175+00:00"
+  },
+  "sample_0033": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "original": 4,
+      "yourtts": 3,
+      "openvoice": 2
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:23:38.393111+00:00"
+  },
+  "sample_0229": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "original": 2,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:24:06.892112+00:00"
+  },
+  "sample_0272": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "cosyvoice3": 1,
+      "yourtts": 4,
+      "original": 2
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:24:35.756451+00:00"
+  },
+  "sample_0227": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 3,
+      "cosyvoice3": 2,
+      "original": 1,
+      "openvoice": 4
+    },
+    "discard": {
+      "yourtts": false,
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:25:01.709027+00:00"
+  },
+  "sample_0339": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "openvoice",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "original": 1,
+      "openvoice": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:25:27.672125+00:00"
+  },
+  "sample_0094": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "original": 1,
+      "cosyvoice3": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:25:52.072605+00:00"
+  },
+  "sample_0441": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "original": 1,
+      "cosyvoice3": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:26:18.652776+00:00"
+  },
+  "sample_0397": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "openvoice": 3,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "yourtts": false,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:26:44.906943+00:00"
+  },
+  "sample_0015": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "openvoice": 3,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:27:13.438430+00:00"
+  },
+  "sample_0216": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 3,
+      "original": 1,
+      "openvoice": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:27:50.408345+00:00"
+  },
+  "sample_0301": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:28:09.573976+00:00"
+  },
+  "sample_0487": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "yourtts",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "cosyvoice3": 3,
+      "openvoice": 2
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:28:33.656581+00:00"
+  },
+  "sample_0195": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "openvoice",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "cosyvoice3": 3,
+      "openvoice": 4,
+      "yourtts": 2
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:29:02.060700+00:00"
+  },
+  "sample_0447": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "cosyvoice3": 1,
+      "original": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:29:26.624561+00:00"
+  },
+  "sample_0224": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 1,
+      "openvoice": 2,
+      "original": 3
+    },
+    "discard": {
+      "yourtts": false,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:29:49.752353+00:00"
+  },
+  "sample_0174": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 1,
+      "yourtts": 3,
+      "original": 2,
+      "cosyvoice3": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:30:11.053685+00:00"
+  },
+  "sample_0435": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 2,
+      "cosyvoice3": 1,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:30:32.263382+00:00"
+  },
+  "sample_0437": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 2,
+      "cosyvoice3": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:30:48.920514+00:00"
+  },
+  "sample_0160": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 3,
+      "cosyvoice3": 2,
+      "openvoice": 4,
+      "original": 1
+    },
+    "discard": {
+      "yourtts": false,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:31:12.470657+00:00"
+  },
+  "sample_0411": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 2,
+      "cosyvoice3": 1,
+      "original": 3
+    },
+    "discard": {
+      "yourtts": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:31:42.392712+00:00"
+  },
+  "sample_0432": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "original": 1,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": true,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:32:12.104480+00:00"
+  },
+  "sample_0161": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "original": 1
+    },
+    "discard": {
+      "yourtts": true,
+      "openvoice": true,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:32:36.192233+00:00"
+  },
+  "sample_0406": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "openvoice": 3,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "original": false,
+      "yourtts": true,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:32:57.100911+00:00"
+  },
+  "sample_0476": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "openvoice": 3,
+      "yourtts": 4,
+      "original": 2
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": true,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:33:23.819819+00:00"
+  },
+  "sample_0095": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 1,
+      "openvoice": 3,
+      "original": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:33:49.546008+00:00"
+  },
+  "sample_0453": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:34:15.482863+00:00"
+  },
+  "sample_0330": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "original": 1,
+      "cosyvoice3": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:34:35.836299+00:00"
+  },
+  "sample_0114": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "original": 1
+    },
+    "discard": {
+      "yourtts": true,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:35:18.456911+00:00"
+  },
+  "sample_0283": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "original": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:35:42.594642+00:00"
+  },
+  "sample_0171": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "original": 2,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:36:03.661885+00:00"
+  },
+  "sample_0265": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "cosyvoice3": 3,
+      "yourtts": 4,
+      "openvoice": 2
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:36:25.436241+00:00"
+  },
+  "sample_0173": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 1,
+      "original": 3,
+      "openvoice": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:37:06.252499+00:00"
+  },
+  "sample_0349": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 2,
+      "cosyvoice3": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:37:24.106784+00:00"
+  },
+  "sample_0425": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "original": 1,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:37:46.288589+00:00"
+  },
+  "sample_0059": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "yourtts",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:38:16.102798+00:00"
+  },
+  "sample_0054": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 3,
+      "openvoice": 4,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:38:41.333065+00:00"
+  },
+  "sample_0240": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "yourtts",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "openvoice": 3,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "original": false,
+      "yourtts": true,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:38:55.776176+00:00"
+  },
+  "sample_0113": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "original": 2,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:39:18.924769+00:00"
+  },
+  "sample_0448": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 3,
+      "openvoice": 4,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:39:39.901683+00:00"
+  },
+  "sample_0012": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 3,
+      "original": 1,
+      "yourtts": 4,
+      "openvoice": 2
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:40:10.185401+00:00"
+  },
+  "sample_0092": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "openvoice",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 3,
+      "yourtts": 4,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "yourtts": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:40:37.536883+00:00"
+  },
+  "sample_0398": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "openvoice": 3,
+      "original": 1
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": true,
+      "openvoice": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:41:00.736411+00:00"
+  },
+  "sample_0466": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 4,
+      "yourtts": 2,
+      "cosyvoice3": 3,
+      "original": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:41:27.351340+00:00"
+  },
+  "sample_0446": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "openvoice": 2,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "yourtts": false,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:41:48.233391+00:00"
+  },
+  "sample_0027": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 4,
+      "cosyvoice3": 2,
+      "yourtts": 3
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:42:11.385538+00:00"
+  },
+  "sample_0190": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "original": 1,
+      "cosyvoice3": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:42:32.333307+00:00"
+  },
+  "sample_0172": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "original": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:42:53.947398+00:00"
+  },
+  "sample_0045": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "openvoice",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 4,
+      "cosyvoice3": 2,
+      "yourtts": 3
+    },
+    "discard": {
+      "original": false,
+      "openvoice": true,
+      "cosyvoice3": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:43:17.285207+00:00"
+  },
+  "sample_0416": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "openvoice": 3,
+      "original": 1,
+      "yourtts": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:43:39.051058+00:00"
+  },
+  "sample_0210": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 3,
+      "openvoice": 1,
+      "yourtts": 4,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "yourtts": true,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:44:04.600690+00:00"
+  },
+  "sample_0211": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 2,
+      "cosyvoice3": 1,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:44:21.500524+00:00"
+  },
+  "sample_0438": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "original",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "original": 1,
+      "yourtts": 4,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "yourtts": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:44:45.938121+00:00"
+  },
+  "sample_0148": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:45:05.346717+00:00"
+  },
+  "sample_0124": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "yourtts": 3,
+      "openvoice": 4,
+      "original": 2
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": true,
+      "openvoice": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:45:22.716278+00:00"
+  },
+  "sample_0030": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "openvoice": 2,
+      "original": 4,
+      "yourtts": 3
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false,
+      "yourtts": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:45:43.470289+00:00"
+  },
+  "sample_0116": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "original": 1,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:46:04.091821+00:00"
+  },
+  "sample_0219": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 1,
+      "yourtts": 4,
+      "cosyvoice3": 3,
+      "original": 2
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:46:25.655866+00:00"
+  },
+  "sample_0076": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "openvoice": 2,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:46:41.700614+00:00"
+  },
+  "sample_0331": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 2,
+      "yourtts": 4,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "yourtts": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:46:55.575401+00:00"
+  },
+  "sample_0154": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true,
+      "openvoice": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:47:12.988429+00:00"
+  },
+  "sample_0179": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 4,
+      "yourtts": 3,
+      "original": 1,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "openvoice": true,
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:47:31.900428+00:00"
+  },
+  "sample_0221": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 1,
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "original": 3
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:48:04.879303+00:00"
+  },
+  "sample_0230": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "cosyvoice3": 2,
+      "original": 1
+    },
+    "discard": {
+      "yourtts": true,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:48:28.733804+00:00"
+  },
+  "sample_0084": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 4,
+      "cosyvoice3": 2,
+      "original": 1,
+      "yourtts": 3
+    },
+    "discard": {
+      "openvoice": true,
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:48:52.253335+00:00"
+  },
+  "sample_0073": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "cosyvoice3": 1,
+      "original": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:49:14.332017+00:00"
+  },
+  "sample_0192": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "original": 1,
+      "cosyvoice3": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:49:33.370719+00:00"
+  },
+  "sample_0018": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 3,
+      "yourtts": 4,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "yourtts": true,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:49:50.606061+00:00"
+  },
+  "sample_0241": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 1,
+      "openvoice": 3,
+      "original": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:50:15.569636+00:00"
+  },
+  "sample_0000": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "openvoice",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "original": 1,
+      "openvoice": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:50:41.983558+00:00"
+  },
+  "sample_0420": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 3,
+      "openvoice": 4,
+      "original": 1,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "yourtts": false,
+      "openvoice": true,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:51:05.696132+00:00"
+  },
+  "sample_0183": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "original",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "cosyvoice3": 1,
+      "original": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": true,
+      "cosyvoice3": false,
+      "original": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:51:32.531233+00:00"
+  },
+  "sample_0029": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 3,
+      "openvoice": 4,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:51:52.922511+00:00"
+  },
+  "sample_0131": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 4,
+      "original": 1,
+      "cosyvoice3": 2,
+      "yourtts": 3
+    },
+    "discard": {
+      "openvoice": true,
+      "original": false,
+      "cosyvoice3": true,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:52:18.587888+00:00"
+  },
+  "sample_0467": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "openvoice",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "cosyvoice3": 2,
+      "openvoice": 3,
+      "yourtts": 4
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:52:39.499622+00:00"
+  },
+  "sample_0164": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "openvoice": 2,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:53:02.422371+00:00"
+  },
+  "sample_0233": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:53:19.068958+00:00"
+  },
+  "sample_0250": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:53:33.402320+00:00"
+  },
+  "sample_0381": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "openvoice": 3
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:53:53.766996+00:00"
+  },
+  "sample_0048": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 3,
+      "yourtts": 2,
+      "cosyvoice3": 1,
+      "openvoice": 4
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "cosyvoice3": false,
+      "openvoice": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:54:29.020185+00:00"
+  },
+  "sample_0309": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "openvoice": 2,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:54:49.891942+00:00"
+  },
+  "sample_0205": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 2,
+      "yourtts": 4,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "yourtts": true,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:55:24.081305+00:00"
+  },
+  "sample_0434": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "openvoice": 3,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:55:42.158938+00:00"
+  },
+  "sample_0321": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "cosyvoice3": 1,
+      "original": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "openvoice": false,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:55:59.137586+00:00"
+  },
+  "sample_0482": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "cosyvoice3": 3,
+      "openvoice": 2
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:56:18.128764+00:00"
+  },
+  "sample_0206": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "original": 1,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "yourtts": false,
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:56:39.536908+00:00"
+  },
+  "sample_0279": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "cosyvoice3",
+      "yourtts",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "cosyvoice3": 3,
+      "yourtts": 4,
+      "openvoice": 2
+    },
+    "discard": {
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:57:04.842615+00:00"
+  },
+  "sample_0445": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 2,
+      "cosyvoice3": 1,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:57:25.484323+00:00"
+  },
+  "sample_0093": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 4,
+      "original": 1,
+      "yourtts": 3,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "openvoice": true,
+      "original": false,
+      "yourtts": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:57:54.408946+00:00"
+  },
+  "sample_0085": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "openvoice",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "original": 3,
+      "openvoice": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:58:14.021142+00:00"
+  },
+  "sample_0138": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "original",
+      "cosyvoice3",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "original": 1,
+      "cosyvoice3": 2,
+      "yourtts": 4
+    },
+    "discard": {
+      "openvoice": true,
+      "original": false,
+      "cosyvoice3": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:58:43.048427+00:00"
+  },
+  "sample_0405": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "cosyvoice3",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "cosyvoice3": 1,
+      "yourtts": 4,
+      "original": 3
+    },
+    "discard": {
+      "openvoice": false,
+      "cosyvoice3": false,
+      "yourtts": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:59:04.551374+00:00"
+  },
+  "sample_0257": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "original",
+      "yourtts",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 2,
+      "yourtts": 3,
+      "openvoice": 4,
+      "cosyvoice3": 1
+    },
+    "discard": {
+      "original": false,
+      "yourtts": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:59:30.285965+00:00"
+  },
+  "sample_0401": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "original": 1,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "openvoice": false,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T15:59:51.696749+00:00"
+  },
+  "sample_0376": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "openvoice",
+      "yourtts",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "openvoice": 4,
+      "yourtts": 3,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "original": false,
+      "openvoice": false,
+      "yourtts": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:00:25.039853+00:00"
+  },
+  "sample_0098": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "original",
+      "yourtts",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "original": 1,
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "original": false,
+      "yourtts": true,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:00:45.843929+00:00"
+  },
+  "sample_0096": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "cosyvoice3",
+      "original"
+    ],
+    "overall_ranking": {
+      "openvoice": 3,
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "original": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:01:14.353307+00:00"
+  },
+  "sample_0423": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 2,
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 3
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:09:38.938655+00:00"
+  },
+  "sample_0251": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "original",
+      "openvoice",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 2,
+      "openvoice": 3,
+      "cosyvoice3": 1
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "openvoice": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:10:03.873334+00:00"
+  },
+  "sample_0268": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "openvoice",
+      "yourtts",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 1,
+      "openvoice": 4,
+      "yourtts": 3,
+      "original": 2
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "openvoice": false,
+      "yourtts": false,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:10:29.859537+00:00"
+  },
+  "sample_0334": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "openvoice",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "openvoice": 3,
+      "original": 1,
+      "cosyvoice3": 2
+    },
+    "discard": {
+      "yourtts": true,
+      "openvoice": true,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:10:51.669435+00:00"
+  },
+  "sample_0292": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 3,
+      "original": 1,
+      "cosyvoice3": 2,
+      "openvoice": 4
+    },
+    "discard": {
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:11:05.855685+00:00"
+  },
+  "sample_0318": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "original",
+      "openvoice",
+      "yourtts"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "original": 3,
+      "openvoice": 1,
+      "yourtts": 4
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false,
+      "yourtts": true
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:12:17.446197+00:00"
+  },
+  "sample_0288": {
+    "annotator": "annotator_2",
+    "is_shared": true,
+    "model_order": [
+      "yourtts",
+      "cosyvoice3",
+      "original",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "cosyvoice3": 2,
+      "original": 1,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "cosyvoice3": false,
+      "original": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:12:37.685173+00:00"
+  },
+  "sample_0127": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "cosyvoice3",
+      "yourtts",
+      "openvoice",
+      "original"
+    ],
+    "overall_ranking": {
+      "cosyvoice3": 2,
+      "yourtts": 4,
+      "openvoice": 3,
+      "original": 1
+    },
+    "discard": {
+      "cosyvoice3": false,
+      "yourtts": true,
+      "openvoice": true,
+      "original": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:12:59.430852+00:00"
+  },
+  "sample_0368": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "yourtts",
+      "original",
+      "cosyvoice3",
+      "openvoice"
+    ],
+    "overall_ranking": {
+      "yourtts": 4,
+      "original": 1,
+      "cosyvoice3": 2,
+      "openvoice": 3
+    },
+    "discard": {
+      "yourtts": true,
+      "original": false,
+      "cosyvoice3": false,
+      "openvoice": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:13:24.223709+00:00"
+  },
+  "sample_0294": {
+    "annotator": "annotator_2",
+    "is_shared": false,
+    "model_order": [
+      "openvoice",
+      "yourtts",
+      "original",
+      "cosyvoice3"
+    ],
+    "overall_ranking": {
+      "openvoice": 4,
+      "yourtts": 2,
+      "original": 3,
+      "cosyvoice3": 1
+    },
+    "discard": {
+      "openvoice": false,
+      "yourtts": false,
+      "original": false,
+      "cosyvoice3": false
+    },
+    "comment": "",
+    "timestamp": "2026-02-17T16:13:51.031909+00:00"
+  }
+}

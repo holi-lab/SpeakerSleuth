@@ -1,0 +1,39 @@
+[
+    {
+        "role": "system",
+        "content": [
+            {"type": "text", "text": "You are an expert at speaker recognition. You can determine the speaker's identity in audio recordings by analyzing their voice characteristics. Focus on the main speaker's voice characteristics. Ignore backchannels, background noise, or short interjections."}
+        ]
+    },
+    {
+        "role": "user",
+        "content": [
+            {
+                "type": "text",
+                "text": "First, listen to this reference audio clip from the target speaker:\n"
+            },
+            {
+                "type": "audio",
+                "audio": "{{ reference_audio_path }}"
+            },
+            {
+                "type": "text",
+                "text": "\n\nYou will hear three versions of the same utterance. Your task is to select the option that is most consistent with the target speaker.\n"
+            },
+            {% for option in options %}
+            {
+                "type": "text",
+                "text": "\nOption {{ option.label }}: "
+            },
+            {
+                "type": "audio",
+                "audio": "{{ option.audio_path }}"
+            },
+            {% endfor %}
+            {
+                "type": "text",
+                "text": "\n\nQuestion: Which option (A, B, or C) is most consistent with the target speaker?\n\nAnswer with ONLY one letter: A, B, or C."
+            }
+        ]
+    }
+]

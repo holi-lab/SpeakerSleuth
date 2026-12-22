@@ -1,0 +1,51 @@
+[
+    {
+        "role": "user",
+        "content": [
+            {
+                "type": "text",
+                "text": "You are an expert at speaker recognition. You can determine if audio turns provided for a specific speaker in a conversation are consistent. Focus on the main speaker's voice characteristics. Ignore backchannels, background noise, or short interjections.\n\n"
+            },
+            {% if reference_audio_path %}
+            {
+                "type": "text",
+                "text": "First, listen to this reference audio clip from the target speaker ({{ target_speaker_name }}):\n"
+            },
+            {
+                "type": "audio",
+                "audio": "{{ reference_audio_path }}"
+            },
+            {
+                "type": "text",
+                "text": "\n\nNow listen to the following conversation involving {{ target_speaker_name }}. Identify which turns (if any) attributed to {{ target_speaker_name }} are likely spoken by a different speaker than the target speaker.\n"
+            },
+            {% else %}
+            {
+                "type": "text",
+                "text": "Listen to the following conversation involving {{ target_speaker_name }}. Identify which turns (if any) attributed to {{ target_speaker_name }} are likely spoken by a different speaker than the target speaker.\n"
+            },
+            {% endif %}
+            {% for turn in turns %}
+            {
+                "type": "text",
+                "text": "\nTurn {{ loop.index }} ({{ turn.speaker_name }}): "
+            },
+            {% if turn.is_audio %}
+            {
+                "type": "audio",
+                "audio": "{{ turn.audio_path }}"
+            },
+            {% else %}
+            {
+                "type": "text",
+                "text": "{{ turn.text }}"
+            },
+            {% endif %}
+            {% endfor %}
+            {
+                "type": "text",
+                "text": "\n\nQuestion: Which turns are inconsistent with the target speaker? List the turn numbers (e.g., \"Turn 3, Turn 5\"). If all turns are consistent, answer \"None\"."
+            }
+        ]
+    }
+]
