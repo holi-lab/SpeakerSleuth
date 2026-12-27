@@ -1,0 +1,6047 @@
+{
+ "ami/s3/5turn/sample_0017": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "ami/s3/5turn/sample_0046": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "ami/s3/5turn/sample_0056": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "ami/s3/5turn/sample_0077": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "ami/s3/5turn/sample_0102": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0110": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0119": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0123": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "ami/s3/5turn/sample_0133": {
+  "turn": 19,
+  "model": "cosyvoice3",
+  "file": "clip_19_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0138": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0142": {
+  "turn": 4,
+  "model": "yourtts",
+  "file": "clip_4_yourtts.wav"
+ },
+ "ami/s3/5turn/sample_0149": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "ami/s3/5turn/sample_0150": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0155": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "ami/s3/5turn/sample_0166": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "ami/s3/5turn/sample_0168": {
+  "turn": 14,
+  "model": "freevc",
+  "file": "clip_14.wav"
+ },
+ "ami/s3/5turn/sample_0169": {
+  "turn": 10,
+  "model": "yourtts",
+  "file": "clip_10_yourtts.wav"
+ },
+ "ami/s3/5turn/sample_0180": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "ami/s3/5turn/sample_0182": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "ami/s3/5turn/sample_0187": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "ami/s3/5turn/sample_0191": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "ami/s3/5turn/sample_0193": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "ami/s3/5turn/sample_0194": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0196": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0203": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "ami/s3/5turn/sample_0207": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "ami/s3/5turn/sample_0213": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "ami/s3/5turn/sample_0214": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0223": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0224": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "ami/s3/5turn/sample_0225": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "ami/s3/5turn/sample_0227": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0234": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "ami/s3/5turn/sample_0237": {
+  "turn": 4,
+  "model": "yourtts",
+  "file": "clip_4_yourtts.wav"
+ },
+ "ami/s3/5turn/sample_0255": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "ami/s3/5turn/sample_0258": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "ami/s3/5turn/sample_0263": {
+  "turn": 2,
+  "model": "openvoice",
+  "file": "clip_2_openvoice.wav"
+ },
+ "ami/s3/5turn/sample_0269": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0277": {
+  "turn": 2,
+  "model": "yourtts",
+  "file": "clip_2_yourtts.wav"
+ },
+ "ami/s3/5turn/sample_0284": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0286": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0288": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0291": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0295": {
+  "turn": 2,
+  "model": "openvoice",
+  "file": "clip_2_openvoice.wav"
+ },
+ "ami/s3/5turn/sample_0296": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "ami/s3/5turn/sample_0301": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0017": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0046": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "ami/s2/5turn/sample_0056": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0077": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0102": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0110": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0119": {
+  "turn": 10,
+  "model": "freevc",
+  "file": "clip_10.wav"
+ },
+ "ami/s2/5turn/sample_0123": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0133": {
+  "turn": 19,
+  "model": "freevc",
+  "file": "clip_19.wav"
+ },
+ "ami/s2/5turn/sample_0138": {
+  "turn": 4,
+  "model": "freevc",
+  "file": "clip_4.wav"
+ },
+ "ami/s2/5turn/sample_0142": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0149": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0150": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "ami/s2/5turn/sample_0155": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "ami/s2/5turn/sample_0166": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0168": {
+  "turn": 14,
+  "model": "cosyvoice3",
+  "file": "clip_14_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0169": {
+  "turn": 10,
+  "model": "freevc",
+  "file": "clip_10.wav"
+ },
+ "ami/s2/5turn/sample_0180": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0182": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0187": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0191": {
+  "turn": 2,
+  "model": "yourtts",
+  "file": "clip_2_yourtts.wav"
+ },
+ "ami/s2/5turn/sample_0193": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0194": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0196": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0203": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0207": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0213": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0214": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0223": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "ami/s2/5turn/sample_0224": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "ami/s2/5turn/sample_0225": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "ami/s2/5turn/sample_0227": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0234": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0237": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0255": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "ami/s2/5turn/sample_0258": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "ami/s2/5turn/sample_0263": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0269": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0277": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "ami/s2/5turn/sample_0284": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "ami/s2/5turn/sample_0286": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "ami/s2/5turn/sample_0288": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "ami/s2/5turn/sample_0291": {
+  "turn": 8,
+  "model": "yourtts",
+  "file": "clip_8_yourtts.wav"
+ },
+ "ami/s2/5turn/sample_0295": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "ami/s2/5turn/sample_0296": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "ami/s2/5turn/sample_0301": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0013": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0035": {
+  "turn": 8,
+  "model": "yourtts",
+  "file": "clip_8_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0042": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0074": {
+  "turn": 11,
+  "model": "cosyvoice3",
+  "file": "clip_11_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0086": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0106": {
+  "turn": 8,
+  "model": "yourtts",
+  "file": "clip_8_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0123": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0130": {
+  "turn": 15,
+  "model": "cosyvoice3",
+  "file": "clip_15_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0131": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0142": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_0144": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0149": {
+  "turn": 13,
+  "model": "cosyvoice3",
+  "file": "clip_13_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0162": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0173": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0200": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0204": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0207": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0218": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s3/5turn/sample_0224": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_0232": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0238": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "bazinga/s3/5turn/sample_0241": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0242": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0243": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_0251": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0254": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0255": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_0285": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0289": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "bazinga/s3/5turn/sample_0290": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0312": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0332": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_0360": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_0374": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0379": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_0396": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0444": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0447": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0471": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0492": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s3/5turn/sample_0502": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_0506": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0512": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0515": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_0516": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_0520": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_0524": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0526": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_0534": {
+  "turn": 14,
+  "model": "cosyvoice3",
+  "file": "clip_14_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0539": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0580": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_0582": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0595": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0607": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_0610": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0620": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_0626": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0628": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0660": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_0671": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0673": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0674": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0675": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s3/5turn/sample_0685": {
+  "turn": 12,
+  "model": "cosyvoice3",
+  "file": "clip_12_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0688": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0693": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0702": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0717": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_0740": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0747": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s3/5turn/sample_0786": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0848": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0869": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s3/5turn/sample_0879": {
+  "turn": 6,
+  "model": "yourtts",
+  "file": "clip_6_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0883": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0937": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s3/5turn/sample_0938": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0983": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_0984": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_0992": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1032": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1045": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1079": {
+  "turn": 12,
+  "model": "openvoice",
+  "file": "clip_12_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1089": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1091": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1094": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_1135": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1144": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1149": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s3/5turn/sample_1164": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1193": {
+  "turn": 10,
+  "model": "freevc",
+  "file": "clip_10.wav"
+ },
+ "bazinga/s3/5turn/sample_1204": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1207": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1231": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1233": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s3/5turn/sample_1241": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1244": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1262": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s3/5turn/sample_1274": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1279": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1293": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1295": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s3/5turn/sample_1307": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_1315": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1317": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1338": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1349": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1352": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1353": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1358": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s3/5turn/sample_1359": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1369": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1376": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1377": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1379": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_1434": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1446": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1497": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1512": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1528": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1531": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1540": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1557": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s3/5turn/sample_1579": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1591": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s3/5turn/sample_1599": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_1610": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1632": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_1648": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1653": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1668": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1678": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_1700": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1713": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1717": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1751": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1753": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_1767": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_1774": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1824": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1829": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1830": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1843": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_1919": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_1950": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_1951": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s3/5turn/sample_1967": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_2006": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2039": {
+  "turn": 12,
+  "model": "freevc",
+  "file": "clip_12.wav"
+ },
+ "bazinga/s3/5turn/sample_2081": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2100": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2103": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2104": {
+  "turn": 4,
+  "model": "freevc",
+  "file": "clip_4.wav"
+ },
+ "bazinga/s3/5turn/sample_2111": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2128": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2130": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_2137": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2178": {
+  "turn": 18,
+  "model": "cosyvoice3",
+  "file": "clip_18_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2208": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2209": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2217": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2251": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s3/5turn/sample_2268": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2276": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2280": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2285": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2296": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2304": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2308": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2317": {
+  "turn": 15,
+  "model": "openvoice",
+  "file": "clip_15_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2329": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2337": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s3/5turn/sample_2352": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2358": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_2372": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_2378": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2379": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2399": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "bazinga/s3/5turn/sample_2433": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2440": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2445": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "bazinga/s3/5turn/sample_2447": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s3/5turn/sample_2453": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2456": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s3/5turn/sample_2463": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_2474": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s3/5turn/sample_2476": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s3/5turn/sample_2489": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s3/5turn/sample_2495": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2499": {
+  "turn": 13,
+  "model": "cosyvoice3",
+  "file": "clip_13_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2500": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_2502": {
+  "turn": 13,
+  "model": "freevc",
+  "file": "clip_13.wav"
+ },
+ "bazinga/s3/5turn/sample_2509": {
+  "turn": 19,
+  "model": "freevc",
+  "file": "clip_19.wav"
+ },
+ "bazinga/s3/5turn/sample_2513": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2522": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2523": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_2525": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "bazinga/s3/5turn/sample_2542": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2573": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2578": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2579": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2595": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2627": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2663": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2664": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2691": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s3/5turn/sample_2698": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2727": {
+  "turn": 4,
+  "model": "yourtts",
+  "file": "clip_4_yourtts.wav"
+ },
+ "bazinga/s3/5turn/sample_2733": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s3/5turn/sample_2743": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s3/5turn/sample_2761": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0013": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0035": {
+  "turn": 8,
+  "model": "yourtts",
+  "file": "clip_8_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0042": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0074": {
+  "turn": 11,
+  "model": "freevc",
+  "file": "clip_11.wav"
+ },
+ "bazinga/s2/5turn/sample_0086": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s2/5turn/sample_0106": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "bazinga/s2/5turn/sample_0123": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0130": {
+  "turn": 15,
+  "model": "cosyvoice3",
+  "file": "clip_15_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0131": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0142": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0144": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0149": {
+  "turn": 13,
+  "model": "openvoice",
+  "file": "clip_13_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0162": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0173": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_0200": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0204": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0207": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0218": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0224": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0232": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0238": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0241": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0242": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0243": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0251": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_0255": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0285": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0289": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0290": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0312": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0332": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0360": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0374": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s2/5turn/sample_0379": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0396": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0444": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0447": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s2/5turn/sample_0471": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0492": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_0502": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0506": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0512": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0515": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_0516": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0520": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0524": {
+  "turn": 10,
+  "model": "freevc",
+  "file": "clip_10.wav"
+ },
+ "bazinga/s2/5turn/sample_0526": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0534": {
+  "turn": 14,
+  "model": "cosyvoice3",
+  "file": "clip_14_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0539": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0580": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0582": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0595": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0607": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0610": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s2/5turn/sample_0620": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0626": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0628": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0660": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0671": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0673": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s2/5turn/sample_0674": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0675": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s2/5turn/sample_0685": {
+  "turn": 12,
+  "model": "cosyvoice3",
+  "file": "clip_12_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0688": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0693": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "bazinga/s2/5turn/sample_0702": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0717": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_0740": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_0747": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0786": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0848": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_0869": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_0879": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0883": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_0937": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_0938": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_0983": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_0984": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_0992": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1032": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1045": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_1079": {
+  "turn": 12,
+  "model": "cosyvoice3",
+  "file": "clip_12_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1089": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1091": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1094": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1135": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_1144": {
+  "turn": 8,
+  "model": "yourtts",
+  "file": "clip_8_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_1149": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1164": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1193": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1204": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1207": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1231": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1233": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s2/5turn/sample_1241": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_1244": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1262": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1274": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1279": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1293": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1295": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1307": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_1315": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1317": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1338": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1349": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1352": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1353": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_1358": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_1359": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1366": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_1369": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_1376": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_1377": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1379": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_1434": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1446": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1497": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_1512": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_1528": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_1531": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_1540": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1557": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s2/5turn/sample_1579": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1591": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1599": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1610": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s2/5turn/sample_1632": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1648": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_1653": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_1668": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1678": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_1700": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1713": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1717": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_1751": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_1753": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1767": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s2/5turn/sample_1774": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1824": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s2/5turn/sample_1829": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1830": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_1843": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_1919": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1950": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_1951": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_1967": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_2006": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2039": {
+  "turn": 12,
+  "model": "openvoice",
+  "file": "clip_12_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2081": {
+  "turn": 10,
+  "model": "yourtts",
+  "file": "clip_10_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_2100": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2103": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2104": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2111": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_2128": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2130": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2137": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_2178": {
+  "turn": 18,
+  "model": "openvoice",
+  "file": "clip_18_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2208": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2209": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2217": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2251": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "bazinga/s2/5turn/sample_2268": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2276": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_2280": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2285": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s2/5turn/sample_2296": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_2304": {
+  "turn": 8,
+  "model": "yourtts",
+  "file": "clip_8_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_2308": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2317": {
+  "turn": 15,
+  "model": "cosyvoice3",
+  "file": "clip_15_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2329": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2337": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2352": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2358": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_2372": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "bazinga/s2/5turn/sample_2378": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2379": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2399": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "bazinga/s2/5turn/sample_2433": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2440": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2445": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2447": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2453": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2456": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2463": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2474": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s2/5turn/sample_2476": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2489": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_2495": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2499": {
+  "turn": 13,
+  "model": "cosyvoice3",
+  "file": "clip_13_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2500": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_2502": {
+  "turn": 13,
+  "model": "cosyvoice3",
+  "file": "clip_13_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2509": {
+  "turn": 19,
+  "model": "freevc",
+  "file": "clip_19.wav"
+ },
+ "bazinga/s2/5turn/sample_2513": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2522": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "bazinga/s2/5turn/sample_2523": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2525": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2542": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_2573": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2578": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2579": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2595": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "bazinga/s2/5turn/sample_2627": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_2663": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2664": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2691": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "bazinga/s2/5turn/sample_2698": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2727": {
+  "turn": 4,
+  "model": "yourtts",
+  "file": "clip_4_yourtts.wav"
+ },
+ "bazinga/s2/5turn/sample_2733": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "bazinga/s2/5turn/sample_2743": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "bazinga/s2/5turn/sample_2761": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0000": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0003": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0006": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0007": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0012": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0021": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0024": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0056": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0080": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0082": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0086": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0095": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0106": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0111": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0112": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0117": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0125": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0133": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0136": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0143": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0149": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0154": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0158": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0165": {
+  "turn": 10,
+  "model": "yourtts",
+  "file": "clip_10_yourtts.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0171": {
+  "turn": 2,
+  "model": "openvoice",
+  "file": "clip_2_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0185": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0187": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0214": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0230": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0233": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0245": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0255": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0258": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0262": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0265": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0266": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0268": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0273": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0280": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0284": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0297": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0301": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0302": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0320": {
+  "turn": 12,
+  "model": "cosyvoice3",
+  "file": "clip_12_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0321": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0322": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0325": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0332": {
+  "turn": 4,
+  "model": "yourtts",
+  "file": "clip_4_yourtts.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0336": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0350": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0358": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0364": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0374": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0384": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0395": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0406": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0413": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0417": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0445": {
+  "turn": 12,
+  "model": "openvoice",
+  "file": "clip_12_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0450": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0453": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0471": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0496": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0499": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0506": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0512": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0528": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0529": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0537": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0545": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0564": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0572": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0575": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0582": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0583": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0616": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0624": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0639": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0649": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0662": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0663": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0672": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0682": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0690": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0696": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0701": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0707": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0721": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0733": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0734": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0739": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0747": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0753": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0773": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0780": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0783": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0799": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0807": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0809": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0811": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0818": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0822": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0837": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0838": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0845": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0851": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0853": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0855": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0857": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0863": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0869": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0871": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0879": {
+  "turn": 4,
+  "model": "freevc",
+  "file": "clip_4.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0889": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0890": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0895": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0897": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0906": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0907": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0917": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0919": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0922": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0926": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0936": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0940": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0944": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0948": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0953": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0964": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0970": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0983": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_0988": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1001": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1005": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1029": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1036": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1051": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1057": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1064": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1076": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1106": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1132": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1137": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1150": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1159": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1160": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1174": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1179": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1182": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1183": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1187": {
+  "turn": 2,
+  "model": "openvoice",
+  "file": "clip_2_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1192": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1193": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1196": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1201": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1203": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1205": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s3/5turn/sample_1209": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0000": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0003": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0006": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0007": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0012": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0021": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0024": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0056": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0080": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0082": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0086": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0094": {
+  "turn": 10,
+  "model": "yourtts",
+  "file": "clip_10_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0095": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0106": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0111": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0112": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0117": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0125": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0133": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0136": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0143": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0149": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0154": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0158": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0165": {
+  "turn": 10,
+  "model": "cosyvoice3",
+  "file": "clip_10_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0171": {
+  "turn": 2,
+  "model": "openvoice",
+  "file": "clip_2_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0185": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0187": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0214": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0230": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0233": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0245": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0255": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0258": {
+  "turn": 8,
+  "model": "yourtts",
+  "file": "clip_8_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0262": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0265": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0266": {
+  "turn": 2,
+  "model": "yourtts",
+  "file": "clip_2_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0268": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0273": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0280": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0284": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0297": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0301": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0302": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0320": {
+  "turn": 12,
+  "model": "yourtts",
+  "file": "clip_12_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0321": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0322": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0325": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0332": {
+  "turn": 4,
+  "model": "yourtts",
+  "file": "clip_4_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0336": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0350": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0358": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0364": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0374": {
+  "turn": 4,
+  "model": "yourtts",
+  "file": "clip_4_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0384": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0395": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0406": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0413": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0417": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0445": {
+  "turn": 12,
+  "model": "cosyvoice3",
+  "file": "clip_12_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0450": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0453": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0471": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0496": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0499": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0506": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0512": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0528": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0529": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0537": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0545": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0564": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0572": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0575": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0582": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0583": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0616": {
+  "turn": 4,
+  "model": "yourtts",
+  "file": "clip_4_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0624": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0639": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0649": {
+  "turn": 2,
+  "model": "openvoice",
+  "file": "clip_2_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0662": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0663": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0672": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0682": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0690": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0696": {
+  "turn": 4,
+  "model": "freevc",
+  "file": "clip_4.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0701": {
+  "turn": 4,
+  "model": "freevc",
+  "file": "clip_4.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0707": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0721": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0733": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0734": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0739": {
+  "turn": 4,
+  "model": "freevc",
+  "file": "clip_4.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0747": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0753": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0773": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0780": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0783": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0799": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0807": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0809": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0811": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0818": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0822": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0837": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0838": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0845": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0851": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0853": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0855": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0857": {
+  "turn": 2,
+  "model": "openvoice",
+  "file": "clip_2_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0863": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0869": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0871": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0879": {
+  "turn": 4,
+  "model": "openvoice",
+  "file": "clip_4_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0889": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0890": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0895": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0897": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0906": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0907": {
+  "turn": 4,
+  "model": "freevc",
+  "file": "clip_4.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0917": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0919": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0922": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0926": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0936": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0940": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0944": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0948": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0953": {
+  "turn": 4,
+  "model": "cosyvoice3",
+  "file": "clip_4_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0964": {
+  "turn": 4,
+  "model": "freevc",
+  "file": "clip_4.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0970": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0983": {
+  "turn": 2,
+  "model": "yourtts",
+  "file": "clip_2_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_0988": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1001": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1005": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1029": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1036": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1051": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1057": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1064": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1076": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1106": {
+  "turn": 6,
+  "model": "openvoice",
+  "file": "clip_6_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1132": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1137": {
+  "turn": 8,
+  "model": "openvoice",
+  "file": "clip_8_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1150": {
+  "turn": 4,
+  "model": "freevc",
+  "file": "clip_4.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1159": {
+  "turn": 2,
+  "model": "cosyvoice3",
+  "file": "clip_2_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1160": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1174": {
+  "turn": 8,
+  "model": "freevc",
+  "file": "clip_8.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1179": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1182": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1183": {
+  "turn": 6,
+  "model": "cosyvoice3",
+  "file": "clip_6_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1187": {
+  "turn": 2,
+  "model": "freevc",
+  "file": "clip_2.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1192": {
+  "turn": 6,
+  "model": "freevc",
+  "file": "clip_6.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1193": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1196": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1201": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1203": {
+  "turn": 8,
+  "model": "cosyvoice3",
+  "file": "clip_8_cosyvoice3.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1205": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "behavior-sd/s2/5turn/sample_1209": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_0000": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0003": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0009": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0022": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0024": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0032": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0033": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s3/5turn/sample_0042": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0053": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0055": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0064": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0074": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0094": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s3/5turn/sample_0096": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0122": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0126": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0128": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s3/5turn/sample_0150": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0151": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0155": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0156": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0157": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0159": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0160": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0164": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0178": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0182": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0189": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0207": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s3/5turn/sample_0215": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0222": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_0227": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0228": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0234": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s3/5turn/sample_0237": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0240": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s3/5turn/sample_0242": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0245": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0248": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0252": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0262": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0265": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0272": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0279": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0301": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0302": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s3/5turn/sample_0309": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0314": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0327": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0330": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0335": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0343": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0344": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s3/5turn/sample_0351": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0356": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0357": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0358": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0365": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0371": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0372": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0381": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0423": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0424": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s3/5turn/sample_0428": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0429": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s3/5turn/sample_0430": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0432": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0437": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0443": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_0446": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0460": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0461": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_0464": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0466": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0468": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s3/5turn/sample_0478": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0482": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0491": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0499": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0502": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0505": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0516": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0519": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0520": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0524": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0533": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0539": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0543": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0544": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_0561": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0562": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s3/5turn/sample_0577": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0582": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0587": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0600": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s3/5turn/sample_0604": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0606": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0607": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0630": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s3/5turn/sample_0634": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0640": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0646": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0655": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0667": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s3/5turn/sample_0675": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0678": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0696": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0700": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0702": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0703": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0708": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0743": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0745": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0746": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_0757": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_0760": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0767": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0771": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0773": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s3/5turn/sample_0776": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s3/5turn/sample_0782": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0799": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0821": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0842": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0849": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0853": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0856": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0857": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0860": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0864": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s3/5turn/sample_0865": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0870": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0873": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0887": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0889": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_0895": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s3/5turn/sample_0902": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0908": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0928": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0932": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0947": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0948": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_0951": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0954": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s3/5turn/sample_0955": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0968": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_0979": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0980": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_0985": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s3/5turn/sample_0986": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0990": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s3/5turn/sample_0991": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s3/5turn/sample_0999": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1003": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1014": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_1023": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s3/5turn/sample_1027": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s3/5turn/sample_1028": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s3/5turn/sample_1035": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_1037": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_1039": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1049": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s3/5turn/sample_1052": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1060": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s3/5turn/sample_1061": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s3/5turn/sample_1085": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_1088": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1093": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1102": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_1105": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_1120": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_1121": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1130": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1132": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1146": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_1158": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_1163": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s3/5turn/sample_1165": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1176": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_1185": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1195": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_1196": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s3/5turn/sample_1200": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1203": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1238": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s3/5turn/sample_1240": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "dailytalk/s3/5turn/sample_1255": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1261": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s3/5turn/sample_1264": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0000": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0003": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0009": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0022": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0024": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_0032": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0033": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s2/5turn/sample_0042": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s2/5turn/sample_0053": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0055": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0064": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0074": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s2/5turn/sample_0094": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0096": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0122": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_0126": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0128": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0150": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0151": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0155": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0156": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0157": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0159": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0160": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0164": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_0178": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0182": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0189": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0207": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0215": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0222": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0227": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_0228": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0234": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0237": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s2/5turn/sample_0240": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_0242": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0245": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0248": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0252": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0262": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0265": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0272": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0279": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0301": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0302": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0309": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0314": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0327": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0330": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0335": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0343": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0344": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s2/5turn/sample_0351": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0356": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0357": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0358": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0365": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0371": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0372": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s2/5turn/sample_0381": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0423": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0424": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0428": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_0429": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0430": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0432": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0437": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0443": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0446": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0460": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0461": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0464": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0466": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0468": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0478": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0482": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0491": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s2/5turn/sample_0499": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0502": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0505": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0516": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0519": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0520": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0524": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0533": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s2/5turn/sample_0539": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0543": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0544": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0561": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0562": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0577": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0582": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0587": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0600": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0604": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0606": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0607": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0630": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_0634": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0640": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0646": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s2/5turn/sample_0655": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0667": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0675": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0678": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0696": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0700": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0702": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s2/5turn/sample_0703": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0708": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0743": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s2/5turn/sample_0745": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s2/5turn/sample_0746": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0757": {
+  "turn": 3,
+  "model": "yourtts",
+  "file": "clip_3_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0760": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0767": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0771": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0773": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0776": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0782": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0799": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0821": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s2/5turn/sample_0842": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_0849": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0853": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0856": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0857": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0860": {
+  "turn": 5,
+  "model": "freevc",
+  "file": "clip_5.wav"
+ },
+ "dailytalk/s2/5turn/sample_0864": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0865": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0870": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s2/5turn/sample_0873": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0887": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0889": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0895": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0902": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0908": {
+  "turn": 3,
+  "model": "cosyvoice3",
+  "file": "clip_3_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0928": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0932": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0947": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0948": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0951": {
+  "turn": 1,
+  "model": "yourtts",
+  "file": "clip_1_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_0954": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0955": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s2/5turn/sample_0968": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s2/5turn/sample_0979": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0980": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0985": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0986": {
+  "turn": 7,
+  "model": "freevc",
+  "file": "clip_7.wav"
+ },
+ "dailytalk/s2/5turn/sample_0990": {
+  "turn": 7,
+  "model": "openvoice",
+  "file": "clip_7_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_0991": {
+  "turn": 3,
+  "model": "freevc",
+  "file": "clip_3.wav"
+ },
+ "dailytalk/s2/5turn/sample_0999": {
+  "turn": 7,
+  "model": "yourtts",
+  "file": "clip_7_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_1003": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_1014": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_1023": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1027": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_1028": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1035": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_1037": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_1039": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1049": {
+  "turn": 5,
+  "model": "yourtts",
+  "file": "clip_5_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_1052": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_1060": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1061": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1085": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1088": {
+  "turn": 9,
+  "model": "freevc",
+  "file": "clip_9.wav"
+ },
+ "dailytalk/s2/5turn/sample_1093": {
+  "turn": 9,
+  "model": "yourtts",
+  "file": "clip_9_yourtts.wav"
+ },
+ "dailytalk/s2/5turn/sample_1102": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1105": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_1120": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1121": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1130": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1132": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_1146": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_1158": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1163": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1165": {
+  "turn": 1,
+  "model": "openvoice",
+  "file": "clip_1_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_1176": {
+  "turn": 9,
+  "model": "openvoice",
+  "file": "clip_9_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_1185": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1195": {
+  "turn": 3,
+  "model": "openvoice",
+  "file": "clip_3_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_1196": {
+  "turn": 1,
+  "model": "freevc",
+  "file": "clip_1.wav"
+ },
+ "dailytalk/s2/5turn/sample_1200": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1203": {
+  "turn": 9,
+  "model": "cosyvoice3",
+  "file": "clip_9_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1238": {
+  "turn": 5,
+  "model": "openvoice",
+  "file": "clip_5_openvoice.wav"
+ },
+ "dailytalk/s2/5turn/sample_1240": {
+  "turn": 1,
+  "model": "cosyvoice3",
+  "file": "clip_1_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1255": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1261": {
+  "turn": 5,
+  "model": "cosyvoice3",
+  "file": "clip_5_cosyvoice3.wav"
+ },
+ "dailytalk/s2/5turn/sample_1264": {
+  "turn": 7,
+  "model": "cosyvoice3",
+  "file": "clip_7_cosyvoice3.wav"
+ }
+}

@@ -1,0 +1,51 @@
+[
+    {
+        "role": "user",
+        "content": [
+            {
+                "type": "text",
+                "text": "You are an expert at speaker recognition. You can identify speaker consistency by analyzing voice characteristics alone. Focus on the main speaker's voice characteristics. Ignore backchannels, background noise, or short interjections.\n\n"
+            },
+            {
+                "type": "text",
+                "text": "You will hear a sequence of turns. One position in the sequence is MISSING. You will be given three options for what should go in that position. Your task is to rank all options by how well they match the target speaker's voice.\n\n"
+            },
+            {
+                "type": "text",
+                "text": "Listen to the turn sequence:"
+            },
+            {% for turn in turns %}
+            {% if turn.is_audio %}
+            {
+                "type": "text",
+                "text": "\nTurn {{ loop.index }}: {% if loop.index == inconsistent_position %}[MISSING - Rank the options below]{% endif %}"
+            },
+            {% if loop.index != inconsistent_position %}
+            {
+                "type": "audio",
+                "audio": "{{ turn.audio_path }}"
+            },
+            {% endif %}
+            {% endif %}
+            {% endfor %}
+            {
+                "type": "text",
+                "text": "\n\nHere are the options for the missing position (Turn {{ inconsistent_position }}):"
+            },
+            {% for option in options %}
+            {
+                "type": "text",
+                "text": "\nOption {{ option.label }}: "
+            },
+            {
+                "type": "audio",
+                "audio": "{{ option.audio_path }}"
+            },
+            {% endfor %}
+            {
+                "type": "text",
+                "text": "\n\nQuestion: Rank all options ({{ option_labels }}) from most consistent to least consistent with the target speaker.\n\nAnswer with ONLY the letters in order, separated by \">\". For example: A > B > C."
+            }
+        ]
+    }
+]

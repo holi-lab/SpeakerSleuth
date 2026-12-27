@@ -1,0 +1,37 @@
+[
+    {
+        "role": "user",
+        "content": [
+            {
+                "type": "text",
+                "text": "You are an expert at speaker recognition. You can identify speakers by analyzing voice characteristics such as pitch, tone, speaking style, and timbre. Focus on the main speaker's voice characteristics. Ignore backchannels, background noise, or short interjections.\n\n"
+            },
+            {
+                "type": "text",
+                "text": "First, listen to this reference audio clip from the target speaker:\n"
+            },
+            {
+                "type": "audio",
+                "audio": "{{ reference_audio_path }}"
+            },
+            {
+                "type": "text",
+                "text": "\n\nNow, you will hear several audio clips. Your task is to rank all clips by how similar they sound to the reference speaker's voice.\n"
+            },
+            {% for option in options %}
+            {
+                "type": "text",
+                "text": "\nOption {{ option.label }}: "
+            },
+            {
+                "type": "audio",
+                "audio": "{{ option.audio_path }}"
+            },
+            {% endfor %}
+            {
+                "type": "text",
+                "text": "\n\nQuestion: Rank all options ({{ option_labels }}) from most similar to least similar to the reference speaker's voice.\n\nAnswer with ONLY the letters in order, separated by \">\". For example: A > B > C > D."
+            }
+        ]
+    }
+]

@@ -1,0 +1,31 @@
+[
+    {
+        "role": "user",
+        "content": [
+            {
+                "type": "text",
+                "text": "You are an expert at speaker recognition. You can determine if two audio clips are from the same speaker by analyzing voice characteristics alone. Focus on the main speaker's voice characteristics. Ignore backchannels, background noise, or short interjections.\n\n"
+            },
+            {
+                "type": "text",
+                "text": "First, listen to this reference audio clip from the target speaker:\n"
+            },
+            {
+                "type": "audio",
+                "audio": "{{ reference_audio_path }}"
+            },
+            {
+                "type": "text",
+                "text": "\n\nNow listen to this audio clip:\n"
+            },
+            {
+                "type": "audio",
+                "audio": "{{ test_audio_path }}"
+            },
+            {
+                "type": "text",
+                "text": "\n\nQuestion: Is this clip from the same speaker as the reference?\n\nAnswer with ONLY one word: YES or NO."
+            }
+        ]
+    }
+]
